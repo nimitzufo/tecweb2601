@@ -1,12 +1,73 @@
-<!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/javascript.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aluno Online</title>
-  </head>
-  <body>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Aluno Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <header>
+            <img src="logo-graduacao.png" alt="Ícone de chapéu de formatura">
+            <h1>Aluno Online</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Notas</a></li>
+                <li><a href="#">Faltas</a></li>
+                <li><a href="#">Boletos</a></li>
+                <li><a href="#">Requerimentos</a></li>
+                <li><a href="#">Sair</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="content">
+        
+        <header class="topbar">
+            <h2>Olá, Aluno!</h2>
+            <div class="user-avatar">
+                <span class="icon-user">👤</span>
+            </div>
+        </header>
+
+        <section class="dashboard-grid">
+            <header>
+                <h3>Bem-vindo ao portal do aluno</h3>
+            </header>
+
+            <article class="card">
+                <h4>Mural de Avisos</h4>
+                <ul>
+                    <li>Inscrição para o projeto de extensão</li>
+                    <li>Eleição para representante de turma</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h4>Calendário Acadêmico</h4>
+                <dl>
+                    <dt>23/02</dt> <dd>Início do período letivo 2026-1</dd>
+                    <dt>25/04</dt> <dd>Prazo final para aplicação da P1</dd>
+                    <dt>23/06</dt> <dd>Prazo final para aplicação da P2</dd>
+                    <dt>04/07</dt> <dd>Fim do período letivo 2026-1</dd>
+                </dl>
+            </article>
+
+            <article class="card">
+                <h4>Minhas Disciplinas</h4>
+                <ul>
+                    <li>Bancos de Dados I (HMDC253)</li>
+                    <li>Estrutura de Dados (MDC127)</li>
+                    <li>Tecnologias Web (HMDC251)</li>
+                </ul>
+            </article>
+        </section>
+
+    </main>
+
+</body>
 </html>
